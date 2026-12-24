@@ -1,0 +1,4 @@
+[
+  {"messages":[{"role":"user","content":"Which star should we look for?"},{"role":"assistant","content":"Try this chart https://example.org/stars or write to sky@example.org."}]},
+  {"chat_messages":[{"sender":"human","text":"What should we call our little observatory?"},{"sender":"assistant","text":"The Lantern."}]}
+]
