@@ -1,3 +1,7 @@
+<p align="center">
+  <a href="https://companionregistry.com/"><img src="https://avatars.githubusercontent.com/u/373081021?s=192&amp;v=4" width="88" height="88" alt="The Companion Registry"></a>
+</p>
+
 # AI Chat Export Toolkit
 
 Inspect a chat export on your own computer, then make a masked text copy of **one** conversation. The Python script reads local JSON and JSONL files. It has no network calls, dependencies, accounts or tracking. The default report contains counts and row types only.
